@@ -3,7 +3,6 @@
 **Fullstack Software Engineer** · Distributed Systems · Offline-First Architectures · High-Performance Web & Mobile
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/adilet-batyrov)
-[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=flat&logo=telegram&logoColor=white)](https://t.me/bbk0629)
 [![Email](https://img.shields.io/badge/Email-adiletb387%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:adiletb387@gmail.com)
 
 ---
