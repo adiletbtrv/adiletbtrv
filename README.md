@@ -3,7 +3,7 @@
 </p>
 
 ### profile
-Fullstack & Systems Engineer focused on offline-first architectures, low-latency data pipelines, and WebGL computational graphics. Tech Lead & Lead Frontend at [OkuLib](https://github.com/adiletbtrv/Okuulib_Frontend).
+Fullstack & Systems Engineer focused on offline-first architectures, low-latency data pipelines, and WebGL computational graphics. Tech Lead & Lead Frontend at [OkuLib](https://github.com/adiletbtrv/okulib-app).
 
 📍 Bishkek, Kyrgyzstan (Open to Global Remote & Relocation)  
 🌐 [LinkedIn](https://www.linkedin.com/in/adilet-batyrov/) • ✉️ [adiletb387@gmail.com](mailto:adiletb387@gmail.com)
@@ -26,7 +26,7 @@ Fullstack & Systems Engineer focused on offline-first architectures, low-latency
 
 ### featured engineering
 
-#### [OkuLib](https://github.com/adiletbtrv/Okuulib_Frontend)
+#### [OkuLib](https://github.com/adiletbtrv/okulib-app)
 **Cross-Platform Digital Library & AI Reader** — *Tech Lead & Lead Frontend*
 - **Concurrency Mutex:** Engineered an atomic JWT refresh mutex with a FIFO interceptor queue, eliminating concurrency race conditions under simultaneous parallel requests.
 - **Resilient AI Streaming:** Implemented full-duplex WebSocket AI streaming with exponential jitter backoff and automated session recovery.
@@ -36,7 +36,7 @@ Fullstack & Systems Engineer focused on offline-first architectures, low-latency
 
 <br>
 
-#### [Sapremo](https://github.com/adiletbtrv/WarehouseManager)
+#### [Sapremo](https://github.com/adiletbtrv/sapremo-warehouse)
 **Offline-First Enterprise Logistics Client (Desktop & PWA)** — *Team Lead*
 - **Resource Optimization:** Packaged via **Tauri v2 (Rust)**, reducing runtime RAM footprint by **60%** compared to standard Electron distributions.
 - **Deterministic Persistence:** Implemented a zero-loss local mutation queue (`syncQueue`) using Dexie.js (IndexedDB) with deterministic conflict resolution on reconnect.
@@ -46,7 +46,7 @@ Fullstack & Systems Engineer focused on offline-first architectures, low-latency
 
 <br>
 
-#### [Dicera](https://github.com/adiletbtrv/Dicera)
+#### [Dicera](https://github.com/adiletbtrv/dicera)
 **AI Tactical Copilot & 3D Mechanics Engine** — *Creator & Architect*
 - **Sub-100ms Retrieval:** Built a RAG pipeline over SRD 5.1 data with deterministic SHA-1 chunking and PostgreSQL `pgvector` (IVFFlat cosine search).
 - **Custom WebGL Math:** Developed a Platonic solid physics engine using geodesic angular lerping (shortest-arc interpolation) to eliminate gimbal lock entirely.
