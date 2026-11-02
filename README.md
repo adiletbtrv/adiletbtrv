@@ -36,13 +36,13 @@ Fullstack & Systems Engineer focused on offline-first architectures, low-latency
 
 <br>
 
-#### [Sapremo](https://github.com/adiletbtrv/sapremo-warehouse)
-**Offline-First Enterprise Logistics Client (Desktop & PWA)** — *Team Lead*
-- **Resource Optimization:** Packaged via **Tauri v2 (Rust)**, reducing runtime RAM footprint by **60%** compared to standard Electron distributions.
-- **Deterministic Persistence:** Implemented a zero-loss local mutation queue (`syncQueue`) using Dexie.js (IndexedDB) with deterministic conflict resolution on reconnect.
-- **Real-Time Data:** Configured STOMP WebSockets with automated background synchronization and message reconciliation.
+#### [Sapremo Warehouse](https://github.com/adiletbtrv/sapremo-warehouse)
+**Offline-First Cold-Chain WMS & Telemetry Gateway** — *Systems Architect & Lead Frontend*
+- **Transactional Outbox & LWW:** Engineered an IndexedDB (`Dexie.js`) outbox mutation queue with optimistic UI convergence (<5ms) and deterministic Last-Write-Wins (LWW) conflict resolution with cryptographic idempotency keys.
+- **Hardware HID Barcode Engine:** Implemented a sub-50ms hardware barcode scanner stream parser, auto-normalizing corrupted Cyrillic/Latin keystroke bursts and verifying GS1 EAN-13 / Code 128 check digits.
+- **Hybrid Desktop/Web Runtime:** Architected a zero-overhead adapter over **Tauri v2 (Rust)** reducing RAM footprint by **60%** vs Electron, backed by a standalone 520+ SKU STOMP WebSocket gateway with chaos network degradation simulation.
 
-`React 18` • `TypeScript` • `Tauri v2 (Rust)` • `Dexie.js` • `IndexedDB` • `STOMP` • `TanStack Query`
+`React 18` • `TypeScript` • `Tauri v2 (Rust)` • `Dexie.js` • `TanStack Query v5` • `STOMP 1.2` • `Turborepo` • `Vitest`
 
 <br>
 
