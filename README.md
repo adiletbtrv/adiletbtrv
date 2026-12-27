@@ -11,26 +11,23 @@ I'm in my last year of software engineering at Ala-Too International University.
 
 ### projects
 
-**[Argus](https://github.com/adiletbtrv/argus)** · Team & Software Lead<br>
-I led our team of five and wrote the Arduino firmware and offline Android app for an assistive cane. The clip-on hardware cost about **$69** without the phone.
+**[Argus](https://github.com/adiletbtrv/argus)** · Team & Software Lead · [3D simulator](https://argus-smart-cane.vercel.app)<br>
+I led our team of five and wrote the Arduino firmware and Android app for an assistive cane. The cane vibrates to warn of obstacles even if the phone disconnects. The app detects **23 obstacle classes** offline. The clip-on hardware cost about **$69** without the phone.
 
 In 2026 we placed **1st** at AIU Innovation Week, **3rd** at the Inclusive Hackathon and made the **top 15 out of 159 applications** at the Physical AI Hackathon.
 
-**[EchoSign](https://github.com/adiletbtrv/echosign)** · Tech Lead<br>
-I built the web console, WebSocket API and Russian Sign Language recognition pipeline, then integrated our Android client. The model got **21 of 23** held-out examples right across four isolated signs.
+**[EchoSign](https://github.com/adiletbtrv/echosign)** · Tech Lead · [Gesture demo](https://echosign-gesture-check.vercel.app/)<br>
+I built the web console, WebSocket API and ONNX classifier, then integrated the Android client. The app streams 15-frame windows of MediaPipe hand landmarks. The classifier got **21 of 23** held-out examples right across four isolated Russian Sign Language signs.
 
 **[Sapremo WMS](https://github.com/adiletbtrv/sapremo-warehouse)** · Software Engineering Intern at MITS<br>
-I coordinated six interns and built the offline sync queue. The move I led from Electron to Tauri cut client RAM use by **about 50%** during the internship. [Try the demo with mock data](https://sapremo-warehouse.vercel.app)
+I coordinated six interns and led the switch from Electron to Tauri. The Tauri build used **about 50% less RAM** during the internship. I built an IndexedDB queue that retries stock edits when the connection returns. [Try the demo with mock data](https://sapremo-warehouse.vercel.app)
 
 **[OkuuLib](https://github.com/adiletbtrv/Okuulib_Frontend)** · Tech Lead & Lead Frontend<br>
-I led our team of seven, assigned tasks and tracked progress. I approved the design, fixed backend issues and built the mobile reader. At TEENNOVATION 2025, I was a finalist and the team won the **Impact Award**.
+I led our team of seven, assigned tasks, tracked progress and approved the design. I fixed backend issues, built the mobile reader and added a queue that lets concurrent API calls share a single token refresh. At TEENNOVATION 2025, I was a finalist and the team won the **Impact Award**.
 
 <p align="center">
   <a href="https://argus-smart-cane.vercel.app"><img src="assets/argus-demo-rounded.svg" width="48%" alt="Explore the Argus 3D simulator"></a>
   <a href="https://echosign-gesture-check.vercel.app/"><img src="assets/echosign-demo-rounded.svg" width="48%" alt="Try EchoSign on recorded signs"></a>
-</p>
-<p align="center">
-  <a href="https://argus-smart-cane.vercel.app">Explore Argus in 3D</a> · <a href="https://echosign-gesture-check.vercel.app/">Try EchoSign on recorded signs</a>
 </p>
 
 ### stack
