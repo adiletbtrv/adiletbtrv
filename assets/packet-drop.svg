@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="154" viewBox="0 0 640 154" role="img" aria-labelledby="title description">
+  <title id="title">Packet Drop</title>
+  <desc id="description">A warehouse terminal has one unsent stock edit and has lost its connection.</desc>
+  <defs>
+    <linearGradient id="panel" x2="100%" y2="100%">
+      <stop stop-color="#191f27"/>
+      <stop offset="1" stop-color="#101319"/>
+    </linearGradient>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M20 0H0V20" fill="none" stroke="#9dd4f2" stroke-opacity=".07"/>
+    </pattern>
+    <clipPath id="corners"><rect width="640" height="154" rx="22"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#corners)">
+    <rect width="640" height="154" fill="url(#panel)"/>
+    <rect x="386" width="254" height="154" fill="url(#grid)"/>
+    <path d="M1 44H639" stroke="#303842"/>
+    <path d="M1 44H138" stroke="#76b8e2"/>
+    <g font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace">
+      <text x="25" y="29" fill="#b9d9ed" font-size="16" letter-spacing="1.1">SAPREMO / STOCK EDIT</text>
+      <text x="25" y="93" fill="#f4f6f8" font-size="38" font-weight="700">Signal lost</text>
+      <text x="27" y="125" fill="#bac5d3" font-size="19">1 unsent change</text>
+    </g>
+
+    <path d="M388 98H424L440 82H473 M507 82H539L556 98H605" fill="none" stroke="#7dc5ef" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="391" y="86" width="25" height="25" rx="6" fill="#203647" stroke="#7dc5ef" stroke-width="2"/>
+    <path d="M398 98l4 4 7-8" fill="none" stroke="#b2e1fc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="585" y="86" width="25" height="25" rx="6" fill="#202630" stroke="#738397" stroke-width="2"/>
+    <path d="M484 77l10 10m0-10l-10 10" stroke="#f5b285" stroke-width="2.75" stroke-linecap="round"/>
+  </g>
+  <rect x=".5" y=".5" width="639" height="153" rx="21.5" fill="none" stroke="#546879"/>
+</svg>
