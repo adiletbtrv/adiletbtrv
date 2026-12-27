@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/adilet_batyrov_banner.png" width="100%" alt="Adilet Batyrov · Full-Stack, Mobile, Embedded">
+  <img src="assets/adilet-batyrov-banner-rounded.svg" width="100%" alt="Adilet Batyrov · Full-Stack, Mobile, Embedded">
 </p>
 
 ### profile
@@ -90,6 +90,11 @@ I added query caching, secure token storage on mobile, and a queue that holds re
 
 ### try the demos
 
-| [Explore Argus in 3D](https://argus-smart-cane.vercel.app) | [Try EchoSign on recorded signs](https://echosign-gesture-check.vercel.app/) |
-| --- | --- |
-| [![Argus landing page and cane preview](assets/argus-demo.png)](https://argus-smart-cane.vercel.app) | [![EchoSign gesture checker with example signs and expected replies](assets/echosign-demo.png)](https://echosign-gesture-check.vercel.app/) |
+<p align="center">
+  <a href="https://argus-smart-cane.vercel.app"><img src="assets/argus-demo-rounded.svg" width="48%" alt="Argus landing page and cane preview"></a>
+  <a href="https://echosign-gesture-check.vercel.app/"><img src="assets/echosign-demo-rounded.svg" width="48%" alt="EchoSign gesture checker with example signs and expected replies"></a>
+</p>
+
+<p align="center">
+  <a href="https://argus-smart-cane.vercel.app">Explore Argus in 3D</a> · <a href="https://echosign-gesture-check.vercel.app/">Try EchoSign on recorded signs</a>
+</p>
