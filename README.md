@@ -1,64 +1,95 @@
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/510d0d19-9739-4508-ac16-6fb0719e7d7d" alt="Adilet Batyrov profile card" width="100%">
+  <img src="assets/adilet_batyrov_banner.png" width="100%" alt="Adilet Batyrov · Full-Stack, Mobile, Embedded">
 </p>
 
 ### profile
-Fullstack & Systems Engineer focused on offline-first architectures, low-latency data pipelines, and WebGL computational graphics. Tech Lead & Lead Frontend at [OkuLib](https://github.com/adiletbtrv/okulib-app).
 
-📍 Bishkek, Kyrgyzstan (Open to Global Remote & Relocation)  
-🌐 [LinkedIn](https://www.linkedin.com/in/adilet-batyrov/) • ✉️ [adiletb387@gmail.com](mailto:adiletb387@gmail.com)
+I'm in my final year at the IT & Business College of Ala-Too International University. I like projects I can test away from my desk. A cane that can warn you when its phone disconnects. A warehouse terminal that can take a stock edit while Wi-Fi is down. A mobile reader that handles images as well as text.
 
----
+📍 Bishkek, Kyrgyzstan<br>
+🌐 [LinkedIn](https://www.linkedin.com/in/adilet-batyrov/) · ✉️ [adiletbatyrov2009@gmail.com](mailto:adiletbatyrov2009@gmail.com)
 
 ### core stack
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=ts,rust,react,postgres,java,py,threejs,docker,tailwind,git,linux&theme=dark" alt="core stack" />
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,js,py,cpp,kotlin,cs,react,dotnet,fastapi,postgres,arduino,tauri,git,githubactions&amp;perline=14&amp;theme=dark" alt="TypeScript, JavaScript, Python, C++, Kotlin, C#, React, .NET, FastAPI, PostgreSQL, Arduino, Tauri, Git, and GitHub Actions" width="620">
 </p>
 
-- **Languages:** TypeScript • Rust • Java • Python • SQL • JavaScript (ES6+)
-- **Frontend & Mobile:** React 18/19 • Next.js • React Native (Expo New Arch) • Three.js (WebGL) • Tailwind CSS / NativeWind
-- **Runtimes & Architecture:** Tauri v2 (Rust) • Offline-First (Dexie.js / IndexedDB) • STOMP / WebSockets • Turborepo Monorepo
-- **Data & Backend:** PostgreSQL (`pgvector`) • Redis • Node.js • Spring Boot • Django / DRF • Supabase • REST
-- **Verification & Testing:** Property-Based Fuzzing (`fast-check`) • Vitest • Jest • Runtime Validation (`zod`)
+**Languages** · `TypeScript` `JavaScript` `Python` `SQL` `C++17` `Kotlin` `C#`<br>
+**Web & backend** · `React` `Fastify` `FastAPI` `ASP.NET Core` `EF Core` `PostgreSQL`<br>
+**Mobile, desktop & hardware** · `React Native` `Expo` `Jetpack Compose` `Tauri` `Arduino`<br>
+**Offline, ML & tooling** · `Dexie.js` `IndexedDB` `WebSockets` `LiteRT` `ONNX Runtime` `Git` `GitHub Actions`
 
 ---
 
-### featured engineering
+### projects
 
-#### [OkuLib](https://github.com/adiletbtrv/okulib-app)
-**Cross-Platform Digital Library & AI Reader** — *Tech Lead & Lead Frontend*
-- **Concurrency Mutex:** Engineered an atomic JWT refresh mutex with a FIFO interceptor queue, eliminating concurrency race conditions under simultaneous parallel requests.
-- **Resilient AI Streaming:** Implemented full-duplex WebSocket AI streaming with exponential jitter backoff and automated session recovery.
-- **Benchmark:** National Finalist at **TEENNOVATION** (Top 7 out of 100+ participating engineering teams).
+#### [Argus](https://github.com/adiletbtrv/argus)
 
-`React Native 0.81` • `Expo SDK 54` • `TypeScript` • `Zustand` • `TanStack Query v5` • `Spring Boot`
+**Assistive smart cane** · Team & Software Lead
 
-<br>
+The cane can warn you about a nearby obstacle even if the phone drops out. I led our five-student team and wrote the Arduino firmware and offline Android app. Running vision on the phone kept the clip-on parts near **$69**, excluding the phone.
 
-#### [Sapremo Warehouse](https://github.com/adiletbtrv/sapremo-warehouse)
-**Offline-First Cold-Chain WMS & Telemetry Gateway** — *Systems Architect & Lead Frontend*
-- **Transactional Outbox & LWW:** Engineered an IndexedDB (`Dexie.js`) outbox mutation queue with optimistic UI convergence (<5ms) and deterministic Last-Write-Wins (LWW) conflict resolution with cryptographic idempotency keys.
-- **Hardware HID Barcode Engine:** Implemented a sub-50ms hardware barcode scanner stream parser, auto-normalizing corrupted Cyrillic/Latin keystroke bursts and verifying GS1 EAN-13 / Code 128 check digits.
-- **Hybrid Desktop/Web Runtime:** Architected a zero-overhead adapter over **Tauri v2 (Rust)** reducing RAM footprint by **60%** vs Electron, backed by a standalone 520+ SKU STOMP WebSocket gateway with chaos network degradation simulation.
+`C++17` `Arduino` `Kotlin` `Jetpack Compose` `LiteRT`
 
-`React 18` • `TypeScript` • `Tauri v2 (Rust)` • `Dexie.js` • `TanStack Query v5` • `STOMP 1.2` • `Turborepo` • `Vitest`
+<details>
+<summary>Firmware, Android, and awards</summary>
 
-<br>
+The firmware reads an ultrasonic sensor, tracks tilt with hysteresis, and sends one-way Bluetooth telemetry. The Android app recognizes 23 obstacle classes offline and plays close-obstacle alerts ahead of navigation audio. My teammates handled soldering, assembly, and the 3D-printed enclosure. We tested the prototype indoors.
 
-#### [Dicera](https://github.com/adiletbtrv/dicera)
-**AI Tactical Copilot & 3D Mechanics Engine** — *Creator & Architect*
-- **Sub-100ms Retrieval:** Built a RAG pipeline over SRD 5.1 data with deterministic SHA-1 chunking and PostgreSQL `pgvector` (IVFFlat cosine search).
-- **Custom WebGL Math:** Developed a Platonic solid physics engine using geodesic angular lerping (shortest-arc interpolation) to eliminate gimbal lock entirely.
-- **Property-Based Verification:** Enforced strict rule engine parsing through generative fuzz testing via `fast-check`.
+In December 2026, Argus took **1st at Innovation Week**, **3rd at the Inclusive Hackathon**, and reached the **top 15 out of 159 applications** at the Physical AI Hackathon.
 
-`React 18` • `Three.js` • `PostgreSQL` • `pgvector` • `Node.js` • `Turborepo` • `Docker` • `Zod`
+</details>
+
+#### [EchoSign](https://github.com/adiletbtrv/echosign)
+
+**Sign recognition at service counters** · Team Lead
+
+A visitor scans a QR code, makes a sign in the Android app, and can read the operator's reply in Russian or Kyrgyz. I led the four-student capstone, built the web console, API, and model service, and integrated my teammate's Android client.
+
+`TypeScript` `Fastify` `PostgreSQL` `FastAPI` `ONNX`
+
+<details>
+<summary>Model, evaluation, and deployment</summary>
+
+I trained an RBF-SVM on four isolated Slovo signs and exported it to ONNX. Five-fold cross-validation across disjoint groups of signers gave **66.7% recall (52/78)** and a **0.14% false-positive rate (27/19,060)** on out-of-vocabulary windows. The team contributed the Android foundation, gesture dictionary, and QA cases. I handled staging, CI, and fixes for capture timing and WebSocket recovery.
+
+</details>
+
+#### [Sapremo WMS](https://github.com/adiletbtrv/sapremo-warehouse)
+
+**Offline-first warehouse client** · Software Engineering Intern at MITS
+
+Low-memory terminals and spotty Wi-Fi shaped this project. I coordinated six interns, led the move from Electron to Tauri, and built the sync queue for warehouse edits. The OS WebView cut client RAM use by **about 50%** during the internship.
+
+`TypeScript` `React` `Tauri` `Dexie.js` `IndexedDB` `WebSockets`
+
+<details>
+<summary>Sync and demo</summary>
+
+Edits go into an IndexedDB queue. The client retries them after reconnecting, using idempotency keys so retries can be recognized. It reconciles pending edits with incoming STOMP updates. The [browser deployment](https://sapremo-warehouse.vercel.app) opens to a login screen and uses mock warehouse data.
+
+</details>
+
+#### [OkuuLib](https://github.com/adiletbtrv/Okuulib_Frontend)
+
+**Digital library and AI reader** · Mobile Developer
+
+I led the technical work for our seven-student team. I assigned tasks, followed everyone's progress, approved the design, and fixed backend issues. On mobile, I built the reader for HTML and image chapters and the Aitu chat over WebSocket.
+
+`React Native` `Expo` `TypeScript` `TanStack Query` `Zustand`
+
+<details>
+<summary>Mobile client and TEENNOVATION</summary>
+
+I added query caching, secure token storage on mobile, and a queue that holds requests while the client refreshes an expired token. At TEENNOVATION 2025, I received a personal **Finalist** certificate and Team OkuuLib received the **Impact Award**.
+
+</details>
 
 ---
 
-### metrics & activity
+### try the demos
 
-<p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=adiletbtrv&show_icons=true&theme=tokyonight&hide_border=true&title_color=7aa2f7&text_color=c0caf5&icon_color=bb9af7&bg_color=161b22" height="150" alt="Adilet's GitHub Stats" />
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=adiletbtrv&layout=compact&theme=tokyonight&hide_border=true&title_color=7aa2f7&text_color=c0caf5&bg_color=161b22" height="150" alt="Top Languages" />
-</p>
+| [Explore Argus in 3D](https://argus-smart-cane.vercel.app) | [Try EchoSign on recorded signs](https://echosign-gesture-check.vercel.app/) |
+| --- | --- |
+| [![Argus landing page and cane preview](assets/argus-demo.png)](https://argus-smart-cane.vercel.app) | [![EchoSign gesture checker with example signs and expected replies](assets/echosign-demo.png)](https://echosign-gesture-check.vercel.app/) |
