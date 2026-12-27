@@ -1,39 +1,29 @@
 <p align="center">
-  <img src="assets/adilet-batyrov-banner-rounded.svg" width="100%" alt="Adilet Batyrov · Full-Stack, Mobile, Embedded">
+  <img src="assets/adilet-batyrov-banner-rounded.svg" width="760" alt="Adilet Batyrov · Full-Stack, Mobile, Embedded">
 </p>
 
 ### profile
 
-I build software that keeps working when the network drops, from a smart cane to a warehouse terminal. Final-year software engineering student at Ala-Too International University.
+I'm in my last year of software engineering at Ala-Too International University. I build web and Android apps, write Arduino firmware and run ML models on phones.
 
 📍 Bishkek, Kyrgyzstan<br>
 🌐 [LinkedIn](https://www.linkedin.com/in/adilet-batyrov/) · ✉️ [adiletbatyrov2009@gmail.com](mailto:adiletbatyrov2009@gmail.com)
 
-### stack
-
-<img src="https://skillicons.dev/icons?i=ts,py,kotlin,cpp,cs,rust,java,react,dotnet,fastapi,postgres,tauri,arduino,githubactions&amp;perline=14&amp;theme=dark" width="620" alt="TypeScript, Python, Kotlin, C++, C#, Rust, Java, React, .NET, FastAPI, PostgreSQL, Tauri, Arduino and GitHub Actions">
-
-**Web & APIs** · React, Fastify, FastAPI, ASP.NET Core, PostgreSQL<br>
-**Mobile, desktop & hardware** · Expo, Jetpack Compose, Tauri, Arduino<br>
-**Offline & ML** · Dexie.js, IndexedDB, WebSockets, LiteRT, ONNX
-
 ### projects
 
 **[Argus](https://github.com/adiletbtrv/argus)** · Team & Software Lead<br>
-Wrote the Arduino firmware and offline Android app for a smart cane.<br>
-**~$69 in hardware** excluding the phone · **Top 15 of 159** at Physical AI Hackathon
+I led our team of five and wrote the Arduino firmware and offline Android app for an assistive cane. The clip-on hardware cost about **$69** without the phone.
+
+In 2026 we placed **1st** at AIU Innovation Week, **3rd** at the Inclusive Hackathon and made the **top 15 out of 159 applications** at the Physical AI Hackathon.
 
 **[EchoSign](https://github.com/adiletbtrv/echosign)** · Tech Lead<br>
-Built the operator console, WebSocket API and sign recognition pipeline. Integrated the team's Android client.<br>
-**21/23 correct** on held-out examples across four isolated signs
+I built the web console, WebSocket API and Russian Sign Language recognition pipeline, then integrated our Android client. The model got **21 of 23** held-out examples right across four isolated signs.
 
 **[Sapremo WMS](https://github.com/adiletbtrv/sapremo-warehouse)** · Software Engineering Intern at MITS<br>
-Coordinated six interns, led the Tauri migration and built offline sync.<br>
-**~50% lower client RAM use** during the internship · [Demo with mock data](https://sapremo-warehouse.vercel.app)
+I coordinated six interns and built the offline sync queue. The move I led from Electron to Tauri cut client RAM use by **about 50%** during the internship. [Try the demo with mock data](https://sapremo-warehouse.vercel.app)
 
 **[OkuuLib](https://github.com/adiletbtrv/Okuulib_Frontend)** · Tech Lead & Lead Frontend<br>
-Led a seven-student team, assigned tasks, approved design, fixed backend issues and built the mobile reader.<br>
-**TEENNOVATION 2025** · Individual finalist · Team Impact Award
+I led our team of seven, assigned tasks and tracked progress. I approved the design, fixed backend issues and built the mobile reader. At TEENNOVATION 2025, I was a finalist and the team won the **Impact Award**.
 
 <p align="center">
   <a href="https://argus-smart-cane.vercel.app"><img src="assets/argus-demo-rounded.svg" width="48%" alt="Explore the Argus 3D simulator"></a>
@@ -43,29 +33,10 @@ Led a seven-student team, assigned tasks, approved design, fixed backend issues 
   <a href="https://argus-smart-cane.vercel.app">Explore Argus in 3D</a> · <a href="https://echosign-gesture-check.vercel.app/">Try EchoSign on recorded signs</a>
 </p>
 
-### packet drop
+### stack
 
-<img src="assets/packet-drop.svg" width="640" alt="Warehouse terminal offline. One stock edit is unsent.">
+<img src="https://skillicons.dev/icons?i=ts,py,kotlin,cpp,cs,rust,java,react,dotnet,fastapi,postgres,tauri,arduino,githubactions&amp;perline=14&amp;theme=dark" width="620" alt="TypeScript, Python, Kotlin, C++, C#, Rust, Java, React, .NET, FastAPI, PostgreSQL, Tauri, Arduino and GitHub Actions">
 
-Wi-Fi drops as you log a stock edit. What's your move?
-
-<details>
-<summary>Retry the request</summary>
-
-**Still offline.** A retry alone won't save the edit if the terminal closes.
-
-</details>
-
-<details>
-<summary>Save the edit on the terminal</summary>
-
-**Stock edit saved.** Sapremo queues the change in IndexedDB and sends it when the connection returns.
-
-</details>
-
-<details>
-<summary>Wait for Wi-Fi</summary>
-
-**The aisle is getting crowded.** The operator can't move on until the edit is saved.
-
-</details>
+**Web & APIs** · React, Fastify, FastAPI, ASP.NET Core, PostgreSQL<br>
+**Mobile, desktop & hardware** · Expo, Jetpack Compose, Tauri, Arduino<br>
+**Offline & ML** · Dexie.js, IndexedDB, WebSockets, LiteRT, ONNX
